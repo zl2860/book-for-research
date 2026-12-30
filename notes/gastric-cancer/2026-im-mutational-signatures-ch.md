@@ -1,6 +1,6 @@
 # Mutational Signatures and Clonal Hematopoiesis in Intestinal Metaplasia across Countries with Varying Stomach Cancer Incidence
 
-<!-- wechat-style-reviewed: 2026-11-10 -->
+<!-- wechat-style-reviewed: 2026-12-30 -->
 
 发现胃肠化生以后，临床上最难回答的问题往往不是“它是不是癌前病变”，而是“这个人究竟有多大概率会继续进展”。
 
@@ -98,15 +98,21 @@ Supplementary Fig. S5 虽列出固定的临床与分子变量集，却没有另�
 
 ## 08｜造血克隆先关联到哪些黏膜变化
 
-CH 原本主要被视为血液系统老化现象。这篇论文更进一步，尝试把它连接到胃黏膜免疫和微生物生态。
+克隆性造血（CH）常见于血液系统老化。作者想知道，造血克隆较大时，胃肠化生（IM）组织里的免疫细胞组成是否也会改变。
 
-合并各突变类型后，PIGR mutations 整体与 high CH 相关（OR = 2.3，P = 0.031），信号主要来自 truncating mutations（OR = 2.8，P = 0.017），而 missense/in-frame mutations 不显著（OR = 1.7，P = 0.43）。PIGR mutation status 与 PIGR expression 也不相关（P = 0.43）；这些未调整的 Fisher tests 没有控制年龄、总突变负荷或多重检验，因此没有直接证明功能丧失，更没有证明 CH 先造成 PIGR 突变。
+高 CH 组的 IM 组织中，PIGR 突变更常见（合并各突变类型，OR = 2.3，P = 0.031）。关联主要来自截短突变（OR = 2.8，P = 0.017），错义突变或框内插入缺失的关联未达统计学显著（OR = 1.7，P = 0.43）。
 
-数据方向与这个模型一致。scRNA-seq 比较 3 个 CH-high 与 10 个 CH-low IM，总 immune cells 的 P = 0.049；bulk RNA-seq 比较 20 个 high CH 与 94 个 non/low CH IM，IgA+ plasma cells 和 mature T cells 的 P 分别为 0.0069 和 0.0034。
+PIGR 是把抗体 IgA 运过上皮细胞、送到黏膜表面的受体。作者提出，若截短突变妨碍这一过程，即使组织中产生 IgA 的浆细胞增多，黏膜表面的抗菌防御仍可能减弱。
 
-为处理组大小不平衡，作者将 20 个 high-CH 样本与每次随机抽取的 20 个 low-CH 样本比较 1,000 次；仅 IgA+ plasma-cell abundance 报告了这项稳健性分析，99.4% 的迭代仍是 high CH 更高（比例检验 P = 0.006），原文未为 mature T cells 报告同类下采样结果。
+研究没有直接测量 IgA 转运。PIGR 突变状态与其表达量也未见显著关联（P = 0.43）。突变共现分析采用未调整的 Fisher 检验，未控制年龄和总突变负荷，也未校正多重比较，无法据此判定受体功能丧失或 CH 先于 PIGR 突变发生。
 
-IgA+ plasma-cell abundance 与 bacterial reads 相关（r = 0.43，P = 1.1 × 10^-5），与 human reads 则不相关（r = 0.056，P = 0.59）。
+单细胞 RNA 测序比较了 3 份高 CH 与 10 份低 CH 的 IM 样本。高 CH 组的免疫细胞占比更高（P = 0.049），差异主要来自 IgA 阳性浆细胞和成熟 T 细胞。
+
+作者再用组织整体 RNA 测序（bulk RNA-seq）估算各类细胞的丰度。与 94 份无 CH 或低 CH 的 IM 样本相比，20 份高 CH 样本中 IgA 阳性浆细胞和成熟 T 细胞的估算丰度均较高，P 值分别为 0.0069 和 0.0034。
+
+两组样本数相差较大。作者每次随机抽取 20 份低 CH 样本，与 20 份高 CH 样本比较，重复 1,000 次。其中 99.4% 的比较仍显示高 CH 组的 IgA 阳性浆细胞丰度中位数更高（比例检验 P = 0.006）。原文未报告成熟 T 细胞的同类下采样结果。
+
+IgA 阳性浆细胞的估算丰度与细菌测序读段数呈正相关（r = 0.43，P = 1.1 × 10^-5），与人源读段数未见显著相关（r = 0.056，P = 0.59）。
 
 ## 09｜“口腔来源”证据走到了哪一步
 

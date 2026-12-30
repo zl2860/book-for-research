@@ -1,6 +1,6 @@
 # Immunosequencing identifies signatures of T cell responses for early detection of nasopharyngeal carcinoma
 
-<!-- wechat-style-reviewed: 2026-11-10 -->
+<!-- wechat-style-reviewed: 2026-12-30 -->
 
 在鼻咽癌高发地区做筛查时，最难处理的往往不是已经出现症状的患者，而是一名没有症状、EBV VCA-IgA 却呈阳性的人：他是否已经接近鼻咽癌发生，是否应该优先接受鼻咽镜检查？
 
@@ -102,17 +102,21 @@ HLA 关联提供了第二层线索。在 1,061 名有 HLA 信息的人中，45/2
 
 在 17 个治疗前鼻咽癌肿瘤的公开单细胞数据中，作者检出 153 个携带鼻咽癌富集 TCR 的 CD8 T 细胞，覆盖 17 个 clonotype；潜在 EBV 反应性 CD8 T 细胞为 110 个、覆盖 27 个 clonotype。两组重叠的 2 个 clonotype 包含 56 个细胞；终末耗竭比例分别为 8.50% 与 20.91%。相对随机匹配克隆，NPC-enriched 与 EBV-reactive 克隆扩增比例为 70.0% 对 23.5%（`p=0.025`）和 37.0% 对 22.2%（`p=0.011`）。
 
-86 个鼻咽癌肿瘤的 bulk RNA-seq 用于重建 TCR 与免疫生态。TCR 丰度与总体 TIL 的 Spearman 相关分别为 EBV 0.89、NPC 0.56、CMV/流感 0.68；完整 86 例中总体 TIL 本身也与生存相关（Supplementary Fig. S8 图面 `p=0.00025`）。
+作者从 86 例鼻咽癌的肿瘤组织 RNA 测序数据（bulk RNA-seq）中重建 TCRβ 序列。肿瘤浸润淋巴细胞（TIL）越多，检出的 TCRβ 通常也越多。潜在 EBV 反应性、鼻咽癌富集和潜在 CMV/流感反应性 TCR 的丰度与总体 TIL 水平的 Spearman 相关系数分别为 0.89、0.56 和 0.68。
 
-排除总体 TIL 最高 7 例和最低 8 例后剩 71 例，NPC-enriched 以 `>3` 分为 37 对 34 人（`p=0.042`），EBV-reactive 以 `>23` 分为 56 对 15 人（`p=0.0011`），CMV/流感以 `>1` 分为 35 对 36 人（`p=0.18`），总体 TIL 以 `>319` 分为 57 对 14 人（`p=0.00066`）。
+完整 86 例中，总体 TIL 水平与生存相关（Supplementary Fig. S8，`p=0.00025`）。如果去掉浸润程度最高的 7 例和最低的 8 例，特定类型的 TCR 与生存还有关联吗？
 
-排除极端值不是连续协变量调整，论文也没有用多变量 Cox 模型控制分期、治疗或说明 cut-off 选择规则。
+在剩下的 71 例中，作者按肿瘤内检出的 TCRβ 序列数分组。鼻咽癌富集 TCR 超过 3 条的 37 人，总体生存曲线高于检出 3 条及以下的 34 人（`p=0.042`）。潜在 EBV 反应性 TCR 超过 23 条的 56 人也比 23 条及以下的 15 人生存更好（`p=0.0011`）。
+
+潜在 CMV/流感反应性 TCR 超过 1 条的 35 人与 1 条及以下的 36 人，生存差异未达统计学显著（`p=0.18`）。按总体 TIL 的 TCRβ 数量分组，超过 319 条的 57 人生存曲线仍高于 319 条及以下的 14 人（`p=0.00066`）。
+
+这些比较使用的是肿瘤组织数据，外周血 T-score 用于前面的筛查分析。排除极端值不能替代连续协变量调整，论文也没有用多变量 Cox 模型控制分期和治疗，或说明如何选择分组阈值。
 
 <a id="reader-npc-fig6"></a>
 
 ![Fig. 6：肿瘤内 NPC-enriched 与 EBV-reactive CD8 T 细胞](../../assets/immunology/2025-npc-tcr-early-detection/fig6-tumor-infiltrating-cd8.png)
 
-简明图注：Fig. 6 将 17 个肿瘤的单细胞状态与 86 个肿瘤的 bulk 信号连接；Kaplan–Meier 比较只是排除 15 个总体 TIL 极端样本后的 71 例子集，不是协变量调整。
+简明图注：Fig. 6A–D 展示 17 个肿瘤中的单细胞状态与克隆扩增，E 展示 86 个肿瘤的 TCRβ 数量和免疫评分。F 的 Kaplan–Meier 曲线比较排除 15 个总体 TIL 极端样本后的 71 例，红线为高组，黑线为低组。
 
 ## 09｜血液中的扩增克隆与肿瘤内克隆如何对应？
 
